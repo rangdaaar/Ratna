@@ -1,0 +1,46 @@
+{
+  "STUDYACEUSERTEST99": {
+    "username": "STUDYACEUSERTEST99",
+    "xp": 420,
+    "rank": "Scholar",
+    "level": 3,
+    "lecturesWatched": 5,
+    "notesOpened": 3,
+    "keysGenerated": 1,
+    "dailyStreak": 2,
+    "hasValidKey": true,
+    "keyExp": 1795407708006,
+    "firstSeenAt": 1795234216952,
+    "lastSeenAt": 1795234908006
+  },
+  "STUDYACEUSERN4VB8A": {
+    "username": "STUDYACEUSERN4VB8A",
+    "displayName": "Student",
+    "xp": 3867,
+    "rank": "Legend",
+    "level": 6,
+    "lecturesWatched": 392,
+    "notesOpened": 49,
+    "keysGenerated": 9,
+    "dailyStreak": 5,
+    "hasValidKey": false,
+    "keyExp": null,
+    "firstSeenAt": 1795234517632,
+    "lastSeenAt": 1797585253132
+  },
+  "STUDYACEUSER977UZX": {
+    "username": "STUDYACEUSER977UZX",
+    "displayName": "UTKARSH",
+    "xp": 2265,
+    "rank": "Ace",
+    "level": 5,
+    "lecturesWatched": 155,
+    "notesOpened": 16,
+    "keysGenerated": 14,
+    "dailyStreak": 5,
+    "hasValidKey": false,
+    "keyExp": null,
+    "firstSeenAt": 1795265127884,
+    "lastSeenAt": 1796128959298
+  }
+}

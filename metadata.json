@@ -1,0 +1,6 @@
+{
+  "name": "Hex Study",
+  "description": "Hex Study — Fast frosted glass batches, HD lectures, offline downloads, and notes workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
